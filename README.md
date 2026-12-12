@@ -2,9 +2,9 @@
 
 Version **2.0.7 is now available in the official Homey Store**.
 
-I’m a retired film editor, not a programmer. With AI assistance, I developed this app for my own home and Homey backups. It now exceeds my needs, and continued maintenance requires more time and expense than I can commit.
+I’m a retired film editor, not a programmer. With AI assistance, I developed this app for my own home and required it to be included in nightly Homey backups. It now exceeds my needs, and continued maintenance requires more time and expense than I can commit.
 
-**Development and personal support are now frozen unless someone takes over.**
+**Development and personal support are now frozen until someone takes over.**
 
 A programmer enthusiastic about home automation would be welcome to take it forward. The source, changelog and user guide are available here.
 
