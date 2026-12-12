@@ -1,3 +1,19 @@
+**New maintainer wanted**
+
+Version **2.0.7 is now available in the official Homey Store**.
+
+I’m a retired film editor, not a programmer. With AI assistance, I developed this app for my own home and Homey backups. It now exceeds my needs, and continued maintenance requires more time and expense than I can commit.
+
+**Development and personal support are now frozen unless someone takes over.**
+
+A programmer enthusiastic about home automation would be welcome to take it forward. The source, changelog and user guide are available here.
+
+**Interested in taking over? Please open a GitHub issue titled “Maintainer interest”.** I can no longer respond to support or feature requests.
+
+John
+
+---
+
 # Local webOS TV Controller 2.0.5
 
 Local webOS TV Controller provides local LG webOS control, source and channel reporting, and Flow cards for TV commands. The source-reported trigger provides the raw source ID and report time, including fresh reports of the same source. Use Request current TV source to ask a connected TV for its current source.
